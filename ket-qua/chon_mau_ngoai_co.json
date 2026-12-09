@@ -1,0 +1,158 @@
+{
+  "seed": 23,
+  "checker_flags": 76,
+  "checker_report_sha256": "0d0a44375d55d8fb384198ee20591c809a1235f2832e321faed3b2f3da8f1a8e",
+  "eligible_oms_images": [
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    13,
+    14,
+    16,
+    20,
+    22,
+    24,
+    25,
+    27,
+    29,
+    30,
+    32,
+    34,
+    35,
+    40
+  ],
+  "eligible_dms_frames_per_clip": {
+    "cab_1001": 235,
+    "cab_1002": 179,
+    "cab_1004": 315,
+    "cab_1005": 344,
+    "cab_1006": 221,
+    "cab_1008": 312
+  },
+  "excluded_clip_level_flags": [
+    "cab_1003",
+    "cab_1007"
+  ],
+  "eligible_manifest_rows": 324,
+  "sample_size_by_unit": {
+    "oms_images": 6,
+    "dms_frames": 3,
+    "manifest_rows": 6
+  },
+  "selected": [
+    {
+      "id": "N-001",
+      "part": "oms",
+      "object": "1",
+      "position": "toan_anh"
+    },
+    {
+      "id": "N-002",
+      "part": "oms",
+      "object": "4",
+      "position": "toan_anh"
+    },
+    {
+      "id": "N-003",
+      "part": "oms",
+      "object": "14",
+      "position": "toan_anh"
+    },
+    {
+      "id": "N-004",
+      "part": "oms",
+      "object": "24",
+      "position": "toan_anh"
+    },
+    {
+      "id": "N-005",
+      "part": "oms",
+      "object": "32",
+      "position": "toan_anh"
+    },
+    {
+      "id": "N-006",
+      "part": "oms",
+      "object": "40",
+      "position": "toan_anh"
+    },
+    {
+      "id": "N-007",
+      "part": "dms",
+      "object": "cab_1004",
+      "position": "66"
+    },
+    {
+      "id": "N-008",
+      "part": "dms",
+      "object": "cab_1005",
+      "position": "98"
+    },
+    {
+      "id": "N-009",
+      "part": "dms",
+      "object": "cab_1006",
+      "position": "196"
+    },
+    {
+      "id": "N-010",
+      "part": "hoso",
+      "object": "cab_1008.mp4",
+      "position": "file+ghi_chu+consent_id+split"
+    },
+    {
+      "id": "N-011",
+      "part": "hoso",
+      "object": "cab_2127.mp4",
+      "position": "file+ghi_chu+consent_id+split"
+    },
+    {
+      "id": "N-012",
+      "part": "hoso",
+      "object": "cab_2254.mp4",
+      "position": "file+ghi_chu+consent_id+split"
+    },
+    {
+      "id": "N-013",
+      "part": "hoso",
+      "object": "syn_0005.png",
+      "position": "file+ghi_chu+consent_id+split"
+    },
+    {
+      "id": "N-014",
+      "part": "hoso",
+      "object": "syn_0033.png",
+      "position": "file+ghi_chu+consent_id+split"
+    },
+    {
+      "id": "N-015",
+      "part": "hoso",
+      "object": "syn_0043.png",
+      "position": "file+ghi_chu+consent_id+split"
+    }
+  ],
+  "human_review_status": "confirmed_by_group",
+  "note": "All DMS clips have some flag. DMS units here are individual unflagged frames, not whole clean clips. Sampling does not use gold/labels about whether an error was injected.",
+  "reviewed_samples": 15,
+  "valid_samples": 15,
+  "defects_found": 0,
+  "defect_counts_by_unit": {
+    "oms_images": {
+      "reviewed": 6,
+      "defects_found": 0
+    },
+    "dms_frames": {
+      "reviewed": 3,
+      "defects_found": 0
+    },
+    "manifest_rows": {
+      "reviewed": 6,
+      "defects_found": 0
+    }
+  }
+}

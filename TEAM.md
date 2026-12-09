@@ -24,8 +24,8 @@ Thắng kiểm Thành → Thành kiểm Đức → Đức kiểm Thắng. Mỗi 
 
 | Việc | Người phụ trách | Bằng chứng |
 | --- | --- | --- |
-| Setup và tích hợp script | Thành; Đức và Thắng bàn giao phần được phân công | src/qc_thanh.py, qc_thang.py, qc_duc.py; tests/test_thanh.py, test_thang.py, test_duc.py; 24 test pass |
-| Đối chiếu cờ DMS, OMS và hồ sơ | Thắng: DMS; Đức: OMS; Thành: hồ sơ | ket-qua/report_CAB-B01.csv: 56 cờ; issue_list.csv: 24 cờ đã xác nhận lỗi thật, có bằng chứng và việc cần xử lý |
+| Setup và tích hợp script | Thành; Đức và Thắng bàn giao phần được phân công | src/qc_thanh.py, qc_thang.py, qc_duc.py; tests/test_thanh.py, test_thang.py, test_duc.py; 35 test pass |
+| Đối chiếu cờ DMS, OMS và hồ sơ | Thắng: DMS; Đức: OMS; Thành: hồ sơ | ket-qua/report_CAB-B01.csv: 76 cờ; issue_list.csv: 24 cờ đã xác nhận lỗi thật, có bằng chứng và việc cần xử lý |
 | Tổng hợp Ô 4 và quyết định lô | Thành tổng hợp; Đức và Thắng cung cấp kết quả kiểm | report/team/group_report.md: Ô 4 đã có số liệu máy, quyết định Rework theo xác nhận của nhóm |
 | Soát fork và hồ sơ nộp | Thành chủ trì; cả nhóm kiểm chéo | Đã kiểm 24 cờ, đủ 12 OMS cao; tích hợp các phần lên main; mỗi người nộp Ô 5 riêng |
 
@@ -40,3 +40,7 @@ Thắng kiểm Thành → Thành kiểm Đức → Đức kiểm Thắng. Mỗi 
 | Thắng | src/qc_thang.py | tests/test_thang.py | report/team/2A202603152_DinhQuangThang.md |
 
 Report chung do đúng script hiện tại sinh ra. Không sửa dữ liệu đầu vào hoặc report thủ công để khớp đáp án. Tên trong bảng là trách nhiệm phần việc; mỗi người tự dùng tài khoản Git của mình khi commit, không đặt author của thành viên khác.
+
+## Bổ sung quy tắc nâng cao và mẫu ngoài cờ
+
+Thành: danh tính; Thắng: MAR/kịch bản và vị trí landmark; Đức: OMS nâng cao. Mã chung src/qc_nang_cao.py, tests/test_nang_cao.py. Đã có 35 test pass và 20 cờ nâng cao bổ sung; 15 mẫu ngoài cờ được nhóm xác nhận hợp lệ, không phát hiện lỗi trên mẫu. Xem ket-qua/quy_tac_nang_cao.md và ket-qua/kiem_ngoai_co.csv.

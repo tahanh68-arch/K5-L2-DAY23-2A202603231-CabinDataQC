@@ -1,0 +1,9 @@
+ma_ca,nhom,du_lieu_mau,test,ky_vong,ket_qua
+NC-01,Danh tính nâng cao,Tên chữ thường/biển số/lat-lon,test_identity_variants_and_controls,Tên/biển số/toạ độ cần cờ,Cờ đúng loại và vị trí; test pass
+NC-02,Danh tính nâng cao,"GPS tắt, tọa độ ngoài miền và cờ cơ bản đã có",test_identity_no_duplicate_basic_flag_and_invalid_coordinate,Không cờ mới,0 cờ; test pass
+NC-03,MAR và kịch bản,MAR cao đủ 10 frame; số sự kiện thiếu,test_mar_minimum_and_occluded_control; test_scenario_count_and_no_expected_metadata,Có cờ đoạn/cấp clip đúng loại,Đạt; test pass
+NC-04,MAR và kịch bản,MAR cao 9 frame; đã yawn/occluded; đủ số sự kiện,test_mar_minimum_and_occluded_control; test_scenario_count_and_no_expected_metadata,Không cờ,0 cờ; test pass
+NC-05,OMS nâng cao,Hông visible khác ghế; child_seat khác seat; thiếu căn cứ belt,test_belt_and_visible_hips; test_child_seat_link_and_empty_seat_candidate,Có cờ liên quan,Đạt; test pass
+NC-06,OMS nâng cao,Ghế đúng có trẻ; belt unknown; hông occluded,test_no_hip_inference_from_occluded_points; test_child_seat_link_and_empty_seat_candidate,Không suy lỗi từ điểm khuất,0 cờ trong đối chứng; test pass
+NC-07,Vị trí Bài 3,Điểm không Outside ngoài box; skeleton nhảy tương đối hộp mặt,test_landmark_jump_compensates_face_translation; test_outside_points_and_frame_gaps_not_geometry_errors,Có cờ đúng loại,Đạt; test pass
+NC-08,Vị trí Bài 3,Face và điểm dịch cùng nhau; điểm Outside; frame không liền,test_landmark_jump_compensates_face_translation; test_outside_points_and_frame_gaps_not_geometry_errors,Không cờ hình học giả,0 cờ; test pass
