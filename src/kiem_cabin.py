@@ -85,11 +85,9 @@ def diem_dung_duoc(L, clip, frame):
 # ĐÃ CÓ SẴN — bản cơ bản theo video
 # =====================================================================
 def hoso_danh_tinh_co_ban(L):
-    """Video Day 23 · chặng 2: check_danh_tinh.py. Chỉ bắt dạng Ho_Ten và chữ GPS."""
-    bt = re.compile(r"[A-Z][a-z]+_[A-Z][a-z]+|GPS|gps")
-    for r in L["manifest"]:
-        if bt.search(r["file"] + " " + r["ghi_chu"]):
-            flag("hoso", r["file"], "file+ghi_chu", "danh_tinh", "cao", "Ô 2", "DANH TINH")
+    """Kiểm danh tính có bằng chứng tên/tọa độ; không cờ riêng chữ GPS."""
+    from qc_thanh import kiem_danh_tinh
+    kiem_danh_tinh(L, flag)
 
 def hoso_thieu_phieu_co_ban(L):
     """Video: ai chưa có mã phiếu thì in THIEU PHIEU. (Bản này còn ngây thơ — xem TODO-1.)"""
@@ -140,7 +138,8 @@ def todo1_hoso_phieu(L):
       nguoi_tick = nguoi_tham_gia (tự nguyện), trang_thai khác da_rut.
     Gợi ý: báo theo từng file của manifest, doi_tuong = tên file.
     """
-    pass
+    from qc_thanh import kiem_phieu
+    kiem_phieu(L, flag)
 
 def todo2_hoso_chia_tap_ma_tran(L):
     """TODO-2 (Ô 1, Ô 3).
@@ -149,7 +148,8 @@ def todo2_hoso_chia_tap_ma_tran(L):
     b) Ma trận phủ: đếm clip THẬT theo (phu_kien của người, light). Phụ kiện lấy từ nguoi_tham_gia.csv
        qua person_id. Ô nào < muc_tieu.json["muc_tieu_moi_o"] -> flag("hoso", "ma_tran", "kinh|ham", "o_thieu", ...).
     """
-    pass
+    from qc_thanh import kiem_chia_tap_ma_tran
+    kiem_chia_tap_ma_tran(L, flag)
 
 def todo3_dms_su_kien_vs_frame(L):
     """TODO-3 (DMS). Đối chiếu hai chiều giữa events.csv và nhãn từng frame:
@@ -161,7 +161,8 @@ def todo3_dms_su_kien_vs_frame(L):
     Sau giờ thực hành, bổ sung nhãn frame ngoài GIA_TRI và hai sự kiện cùng loại chồng nhau.
     Dùng các mã quy tắc trong bảng mã QC để report được chấm đúng loại lỗi.
     """
-    pass
+    from qc_thang import kiem_su_kien
+    kiem_su_kien(L, flag)
 
 def todo4_dms_ear(L):
     """TODO-4 (DMS × Bài 3). EAR đối chiếu nhãn eye — NGƯỠNG THEO TỪNG CLIP.
@@ -171,7 +172,8 @@ def todo4_dms_ear(L):
     Đừng dùng một ngưỡng chung 0,2 cho mọi người: thử rồi xem clip đeo kính trong lô luyện.
     Mỗi cờ là câu hỏi: nhãn sai (mắt nhắm thật) hay điểm Bài 3 sai (lóa kính)? -> mở video.
     """
-    pass
+    from qc_thang import kiem_ear
+    kiem_ear(L, flag)
 
 def todo5_bai3_cau_truc(L):
     """TODO-5 (Bài 3, Facial Landmark 50). Với mỗi (clip, frame):
@@ -181,7 +183,8 @@ def todo5_bai3_cau_truc(L):
       longmaytrai (0–4) nhỏ hơn longmayphai (5–9).
     Gộp các frame liền nhau bằng gop_frame() để báo theo đoạn.
     """
-    pass
+    from qc_thang import kiem_diem_mat
+    kiem_diem_mat(L, flag)
 
 def todo6_bai2_mat_na(L):
     """TODO-6 (Bài 2, mặt nạ dây an toàn; category 'seatbelt', attributes part/seat).
@@ -190,7 +193,8 @@ def todo6_bai2_mat_na(L):
     - hai mặt nạ trùng nhau > 30% diện tích mặt nạ nhỏ hơn.
     Gợi ý: vẽ polygon ra ảnh nhị phân bằng PIL.ImageDraw.polygon rồi so pixel (numpy).
     """
-    pass
+    from qc_duc import kiem_mat_na
+    kiem_mat_na(L, flag)
 
 def todo7_bai4_pose(L):
     """TODO-7 (Bài 4, pose 17 điểm, L = trái ảnh = số lẻ).
@@ -199,7 +203,8 @@ def todo7_bai4_pose(L):
     - dưới 6 điểm Visible mà scope khác UNCERTAIN_SCOPE (khi còn mốc đầu 1–5);
     - L/R theo ảnh: x(7) < x(6) và x(13) < x(12). KHÔNG kiểm cổ tay: khoanh tay là hợp lệ.
     """
-    pass
+    from qc_duc import kiem_pose
+    kiem_pose(L, flag)
 
 # =====================================================================
 # TUỲ CHỌN (+)
@@ -231,11 +236,13 @@ def main():
     ap.add_argument("lo"); ap.add_argument("--out", default="report.csv")
     a = ap.parse_args()
     L = nap_lo(a.lo)
-    for fn in (hoso_danh_tinh_co_ban, hoso_thieu_phieu_co_ban, dms_bang_su_kien, oms_bai1_co_ban,
+    FLAGS.clear()
+    for fn in (hoso_danh_tinh_co_ban, dms_bang_su_kien, oms_bai1_co_ban,
                todo1_hoso_phieu, todo2_hoso_chia_tap_ma_tran, todo3_dms_su_kien_vs_frame, todo4_dms_ear,
                todo5_bai3_cau_truc, todo6_bai2_mat_na, todo7_bai4_pose,
                tuychon_danh_tinh_nang_cao, tuychon_dms_mar_kich_ban, tuychon_oms_nang_cao, tuychon_bai3_vi_tri):
         fn(L)
+    os.makedirs(os.path.dirname(os.path.abspath(a.out)), exist_ok=True)
     with open(a.out, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["phan", "doi_tuong", "vi_tri", "quy_tac", "muc", "bai", "chi_tiet"])
         w.writeheader(); w.writerows(FLAGS)

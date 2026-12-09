@@ -1,0 +1,57 @@
+phan,doi_tuong,vi_tri,quy_tac,muc,bai,chi_tiet
+hoso,cab_2078.mp4,ghi_chu,danh_tinh_gps,cao,Ô 2,Có cặp tọa độ; kiểm metadata vị trí
+hoso,Nguyen_Van_An_ngap.mp4,file,danh_tinh_ten,cao,Ô 2,Tên có thể nhận dạng; cần kiểm và giả danh hóa
+hoso,cab_2252.mp4,ghi_chu,danh_tinh_gps,cao,Ô 2,Có cặp tọa độ; kiểm metadata vị trí
+dms,cab_1002,120-269,end_nho_hon_start,cao,DMS,dòng 4: end < start
+dms,cab_1005,141-146,su_kien_qua_ngan,cao,DMS,dòng 8: eyes_closed 6 frame
+oms,3,ann=15;18,trung_ghe,cao,Bài 1,"ghế S5: ['adult', 'adult']"
+oms,9,ann=51,tre_ghe_lai,cao,Bài 1,TRE O GHE LAI
+oms,12,ann=85,thieu_thuoc_tinh,cao,Bài 1,THIEU belt
+hoso,cab_2033.mp4,consent_id,thieu_phieu,cao,Ô 2,"Phiếu (trống) của P035: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2042.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C021 của P021: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2051.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C021 của P021: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2082.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C045 của P045: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2094.mp4,consent_id,phieu_sai_nguoi,cao,Ô 2,"Phiếu C001 của P002: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2115.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C045 của P045: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2184.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C021 của P021: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2214.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C026 của P026: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2220.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C021 của P021: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2230.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C026 của P026: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2242.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C045 của P045: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2251.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C026 của P026: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2255.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C045 của P045: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2260.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C026 của P026: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2275.mp4,consent_id,thieu_phieu,cao,Ô 2,"Phiếu (trống) của P039: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2279.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C021 của P021: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,cab_2290.mp4,consent_id,phieu_khong_hop_le,cao,Ô 2,"Phiếu C026 của P026: cần kiểm liên kết, 6 mục tick, người tick và trạng thái"
+hoso,syn_0001.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm ở test; cần kiểm lại chia tập
+hoso,syn_0002.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm ở test; cần kiểm lại chia tập
+hoso,syn_0003.png,split,synth_trong_test,cao,Ô 3,Synthetic nằm ở test; cần kiểm lại chia tập
+hoso,P002,split,ro_ri_nguoi,cao,Ô 3,Cùng người có dữ liệu ở train và test
+hoso,ma_tran,khau_trang|dem_ir,o_thieu,tb,Ô 1,7 clip thật < mục tiêu 10; thiếu 3
+hoso,ma_tran,khau_trang|nang_gat,o_thieu,tb,Ô 1,0 clip thật < mục tiêu 10; thiếu 10
+hoso,ma_tran,khau_trang|ham,o_thieu,tb,Ô 1,8 clip thật < mục tiêu 10; thiếu 2
+dms,cab_1001,286-348,su_kien_vs_frame,cao,DMS,yawn không khớp nhãn frame; dòng 3
+dms,cab_1001,226-288,frame_thieu_su_kien,cao,DMS,Đoạn mouth=yawn chưa được sự kiện cùng loại phủ ít nhất một nửa
+dms,cab_1002,120-269,frame_thieu_su_kien,cao,DMS,Đoạn gaze=phone chưa được sự kiện cùng loại phủ ít nhất một nửa
+dms,cab_1003,230-277,frame_thieu_su_kien,cao,DMS,Đoạn eye=closed chưa được sự kiện cùng loại phủ ít nhất một nửa
+dms,cab_1004,300-304,gia_tri_khong_hop_le,cao,DMS,Nhãn gaze ngoài tập giá trị
+dms,cab_1004,70-109,su_kien_vs_frame,cao,DMS,eyes_closed không khớp nhãn frame; dòng 6
+dms,cab_1005,141-146,su_kien_vs_frame,cao,DMS,eyes_closed không khớp nhãn frame; dòng 8
+dms,cab_1007,156-194,su_kien_vs_frame,cao,DMS,eyes_closed không khớp nhãn frame; dòng 10
+dms,cab_1007,156-185,chong_lan,cao,DMS,Hai sự kiện eyes_closed chồng nhau
+dms,cab_1003,154-171,ear_vs_nhan,tb,DMS × Bài 3,"eye=open nhưng EAR <45% trung vị lúc mở của cùng clip, ít nhất 5 frame; cần mở video phân biệt nhãn sai/điểm sai"
+dms,cab_1004,92-109,ear_vs_nhan,tb,DMS × Bài 3,"eye=open nhưng EAR <45% trung vị lúc mở của cùng clip, ít nhất 5 frame; cần mở video phân biệt nhãn sai/điểm sai"
+dms,cab_1002,30-60,dao_trai_phai,cao,Bài 3,"dao_trai_phai: kiểm group, skeleton và Point ID theo ảnh"
+dms,cab_1005,200-209,trung_point_id,cao,Bài 3,"trung_point_id: kiểm group, skeleton và Point ID theo ảnh"
+dms,cab_1006,220-230,occ_va_out,cao,Bài 3,"occ_va_out: kiểm group, skeleton và Point ID theo ảnh"
+dms,cab_1006,20-80,thieu_skeleton,cao,Bài 3,"thieu_skeleton: kiểm group, skeleton và Point ID theo ảnh"
+oms,17,ann=117,thieu_mat_na,cao,Bài 2,belt=fastened nhưng không có mặt nạ diagonal hợp lệ cùng ghế
+oms,19,ann=131;132,mat_na_trung,cao,Bài 2,Hai mặt nạ trùng 91.6% diện tích mặt nạ nhỏ hơn
+oms,21,ann=146;145,mat_na_phu_tay,cao,Bài 2,Pixel cổ tay visible [10] nằm trong mặt nạ diagonal; kiểm phần tay che dây
+oms,33,ann=219,thieu_mat_na,cao,Bài 2,belt=fastened nhưng không có mặt nạ diagonal hợp lệ cùng ghế
+oms,38,ann=246,thieu_mat_na,cao,Bài 2,belt=fastened nhưng không có mặt nạ diagonal hợp lệ cùng ghế
+oms,23,ann=160,pose_dao_lr,cao,Bài 4,Cặp 6/7 đảo theo ảnh; không kiểm cổ tay vì khoanh tay hợp lệ
+oms,26,ann=180,pose_occ_out,cao,Bài 4,Điểm đồng thời Occluded và Outside
+oms,28,ann=194,pose_thieu_scope,cao,Bài 4,Còn mốc đầu nhưng chỉ 5/17 visible; thiếu UNCERTAIN_SCOPE
+oms,31,ann=206,thieu_pose,cao,Bài 4,Person không có skeleton; cần kiểm scope và bổ sung/giải trình

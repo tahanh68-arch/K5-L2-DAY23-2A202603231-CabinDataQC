@@ -27,7 +27,7 @@ Thắng kiểm Thành → Thành kiểm Đức → Đức kiểm Thắng. Mỗi 
 | Setup và tích hợp script | Thành; Đức và Thắng bàn giao phần được phân công | src/qc_thanh.py, qc_thang.py, qc_duc.py; tests/test_thanh.py, test_thang.py, test_duc.py; 24 test pass |
 | Đối chiếu cờ DMS, OMS và hồ sơ | Thắng: DMS; Đức: OMS; Thành: hồ sơ | ket-qua/report_CAB-B01.csv: 56 cờ; issue_list.csv: 24 cờ đã xác nhận lỗi thật, có bằng chứng và việc cần xử lý |
 | Tổng hợp Ô 4 và quyết định lô | Thành tổng hợp; Đức và Thắng cung cấp kết quả kiểm | report/team/group_report.md: Ô 4 đã có số liệu máy, quyết định Rework theo xác nhận của nhóm |
-| Soát fork và hồ sơ nộp | Thành chủ trì; cả nhóm kiểm chéo | Đã kiểm 24 cờ, đủ 12 OMS cao; chưa commit/push; mỗi người nộp Ô 5 riêng |
+| Soát fork và hồ sơ nộp | Thành chủ trì; cả nhóm kiểm chéo | Đã kiểm 24 cờ, đủ 12 OMS cao; tích hợp các phần lên main; mỗi người nộp Ô 5 riêng |
 
 `ket-qua/prompt_ai.md` là sản phẩm bắt buộc của Day 23. Ô 5 tự chấm của từng thành viên giữ trong `local/`, nộp riêng qua LMS, không đưa lên Git.
 
