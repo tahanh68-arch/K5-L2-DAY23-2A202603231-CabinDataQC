@@ -1,0 +1,7 @@
+﻿"nhom_ky_nang","buoi","diem_1_den_3","bang_chung (1 câu)","viec_cu_the_truoc_Day24"
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)","Day 16","3","Day 16: tham gia rà 749 đường dẫn và MD5, metadata 8 drive và thứ tự khung trong phần dữ liệu và nguồn gốc của nhóm.",""
+"Synthetic & domain gap","Day 17–18","3","Day 17 có báo cáo rà 30 ảnh CARLA theo kịch bản; Day 18 có đối chiếu nhãn thật và so sánh baseline real_only, synth_only để phân tích domain gap.",""
+"Pipeline & active learning","Day 19","3","Day 19 hoàn thành pipeline hai vòng active learning, mỗi vòng chọn và duyệt 15 ảnh; báo cáo ghi mAP50 từ 0,701 lên 0,817 trên bộ test đã khóa.",""
+"Road elements & SVM","Day 20","3","Day 20 phụ trách phần QC và kiểm thử, có pilot CVAT c04 gồm 60 box thuộc 3 track; chưa có bằng chứng chạy SVM riêng nên không tự nhận đã hoàn thành phần đó.",""
+"Gán nhãn DMS & OMS","Day 21–22","3","Day 21 phụ trách c2 và lượt gán độc lập c1; Day 22 phụ trách OMS w06–w10, pose w08/w09 và tích hợp hồ sơ, nhóm đã xác nhận kiểm chéo và phân xử.",""
+"Cabin: thu, đồng ý, script QC","Day 23","3","Day 23 phụ trách TODO-1/2 và tích hợp, cùng nhóm xác nhận 24 cờ lỗi thật và chốt Rework; lô luyện có precision 86,7%, recall 100%, toàn bộ 24 test pass.",""
