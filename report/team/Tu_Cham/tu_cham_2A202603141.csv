@@ -1,0 +1,7 @@
+﻿"nhom_ky_nang","buoi","diem_1_den_3","bang_chung (1 câu)","viec_cu_the_truoc_Day24"
+"Thu thập (theo yêu cầu, theo lỗi model, dataset công khai)","Day 16","2","Đã tham gia kiểm chung độ phủ và nguồn gốc dữ liệu trong CAB-B01 ở Day 23, nhưng hồ sơ hiện có chưa kèm báo cáo Day 16 riêng của tôi.",""
+"Synthetic & domain gap","Day 17–18","2","Đã vận dụng phân biệt real và synth khi nhóm kiểm nguồn dữ liệu và chia tập ở Day 23, nhưng chưa có số đo domain gap cá nhân của Day 17–18 trong hồ sơ hiện có.",""
+"Pipeline & active learning","Day 19","2","Đã tham gia quy trình máy phát cờ, người kiểm và phản hồi qua 24 issue Day 23, nhưng chưa có kết quả chạy vòng active learning cá nhân của Day 19 trong hồ sơ hiện có.",""
+"Road elements & SVM","Day 20","2","Tài liệu phân công Day 20 ghi tôi phụ trách đọc XML CVAT, mapping track và ann2, nhưng chưa có bằng chứng chạy SVM hoặc hoàn tất XML riêng để khẳng định kết quả.",""
+"Gán nhãn DMS & OMS","Day 21–22","2","Đã vận dụng quy ước OMS, mặt nạ dây và pose 17 điểm trong TODO-6/7 Day 23, phụ trách kiểm đủ 12 cờ OMS mức cao I-001–I-012.",""
+"Cabin: thu, đồng ý, script QC","Day 23","2","Phụ trách src/qc_duc.py và tests/test_duc.py, kiểm chéo phần DMS của Thắng và cùng nhóm xác nhận 24 cờ lỗi thật, chốt Rework cho CAB-B01.",""
